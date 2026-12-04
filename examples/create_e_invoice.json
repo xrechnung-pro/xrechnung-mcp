@@ -1,0 +1,47 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "create_e_invoice",
+    "arguments": {
+      "invoice": {
+        "number": "RE-2026-0042",
+        "issueDate": "2026-10-11",
+        "dueDate": "2026-10-25",
+        "deliveryDate": "2026-10-09",
+        "taxMode": "standard",
+        "seller": {
+          "name": "Elektro Nord GmbH",
+          "street": "Hafenstraße 12",
+          "zip": "20457",
+          "city": "Hamburg",
+          "country": "DE",
+          "vatId": "DE123456789",
+          "contactName": "Anna Nord",
+          "phone": "+49 40 123456",
+          "email": "rechnung@elektro-nord.de",
+          "iban": "DE02120300000000202051"
+        },
+        "buyer": {
+          "name": "Kunde Bau GmbH",
+          "street": "Lindenweg 3",
+          "zip": "22085",
+          "city": "Hamburg",
+          "country": "DE",
+          "email": "buchhaltung@kunde-bau.de"
+        },
+        "lines": [
+          {
+            "description": "Elektroinstallation Küche",
+            "quantity": 7.5,
+            "unit": "HUR",
+            "unitPrice": 64.5,
+            "vatRate": 19
+          }
+        ]
+      },
+      "delivery": "links"
+    }
+  }
+}

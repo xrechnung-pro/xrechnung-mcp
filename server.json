@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.xrechnung-pro/e-rechnung",
+  "title": "XRechnung Pro",
+  "description": "German e-invoices (XRechnung, ZUGFeRD): create and validate, KoSIT-checked. 3 per month free.",
+  "version": "1.2.0",
+  "websiteUrl": "https://xrechnung-pro.de/ki-agenten",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://xrechnung-pro.de/mcp"
+    }
+  ]
+}
