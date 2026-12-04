@@ -67,6 +67,10 @@ curl -s https://xrechnung-pro.de/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
 
+## Related
+
+- [xrechnung-fehlercodes](https://github.com/xrechnung-pro/xrechnung-fehlercodes): German explanations for 307 validation rules (BR-DE, BR-CO, PEPPOL), as JSON and CSV.
+
 ## Example prompts
 
 - "Create an e-invoice from Elektro Nord GmbH to Kunde Bau GmbH: 7.5 hours electrical installation at 64.50 EUR, 19 % VAT, due in 14 days."
