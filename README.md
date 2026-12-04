@@ -18,8 +18,8 @@ From 1 January 2025 every business in Germany must be able to receive e-invoices
 
 | Tool | What it does | Cost |
 |---|---|---|
-| `create_e_invoice` | Builds a ZUGFeRD PDF and an XRechnung XML from structured data and returns download links (valid 30 minutes). Supports 19 / 7 / 0 % VAT, Kleinunternehmer (§ 19 UStG), reverse charge (§ 13b UStG), intra-EU supply, export, public authorities with Leitweg-ID, partial invoices. | 3 per month free, then paid |
-| `validate_e_invoice` | Checks an XRechnung (UBL or CII) or a ZUGFeRD / Factur-X PDF with the KoSIT validator and explains every error in German. | free |
+| `create_e_invoice` | Builds a ZUGFeRD PDF and an XRechnung XML from structured data and returns download links (valid 30 minutes). Supports 19 / 7 / 0 % VAT, Kleinunternehmer (§ 19 UStG), reverse charge (§ 13b UStG), intra-EU supply, export, public authorities with Leitweg-ID, partial invoices. Also correction and cancellation invoices (`typeCode` 384 with `precedingNumber`, negative quantities). The PDF carries a GiroCode (EPC QR code) for payment by banking app. | 3 per month free, then paid |
+| `validate_e_invoice` | Checks an XRechnung (UBL or CII) or a ZUGFeRD / Factur-X PDF with the KoSIT validator and explains every error in German, with a link to a page per rule (https://xrechnung-pro.de/fehler). | free |
 | `check_leitweg_id` | Checks structure and check digits of a Leitweg-ID. | free |
 | `get_account_status` | Prices, remaining free quota, plan and credits. | free |
 | `start_purchase` | Starts a purchase for the user and returns a Stripe checkout link. | |
