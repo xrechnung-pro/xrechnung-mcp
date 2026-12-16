@@ -1,5 +1,7 @@
 # XRechnung Pro MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xrechnung-pro-xrechnung-mcp-bb255bdc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xrechnung-pro-xrechnung-mcp-bb255bdc)
+
 Remote MCP server for German e-invoices (E-Rechnung). An AI agent can create, validate and check invoices in the formats that German law and public authorities require: **XRechnung 3.0.2 (UBL)** and **ZUGFeRD / Factur-X (EN 16931, PDF/A-3)**. Every created file is checked with the official KoSIT validator before it is delivered.
 
 - Endpoint: `https://xrechnung-pro.de/mcp` (Streamable HTTP, stateless)
